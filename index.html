@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementy</title>
+</head>
+<body>
+    <input type="text" name="" id="pkt"><button onclick="PKT()">Paketi Aç</button>
+    <p id="p">Puan: 0</p>
+    <p id="me">Mücevher: 0</p>
+    <p id="svy">Seviye: 0</p>
+    <p id="gc">Güç: 0</p>
+    <button onclick="AS()">A Sandığı (200p)</button>
+    <button onclick="BS()">B Sandığı (1500p)</button>
+    <button onclick="CS()">C Sandığı (10000p)</button>
+    <button onclick="DS()">D Sandığı (3m)</button>
+    <button onclick="ES()">E Sandığı (10m)</button>
+    <button onclick="S()">Saldır!</button>
+    <select name="" id="be">
+        <option value="poh">Fosforoksit Hidrojen</option>
+        <option value="cskad">Cıva Sezyum Kadulyum</option>
+        <option value="soph">Sülfüroksit Fosforhidrolik</option>
+        <option value="hs">Helyusezyumoksit</option>
+    </select>
+    <button onclick="EB()">Element Birleştirici'yi kullan.</button>
+    <h3>Elementlerin: </h3><hr>
+    <p id="el">İyot (+3p/s) <br> Demir (+1g/s) <br> </p>
+    <script>
+        var pe = document.getElementById("p");
+        var me = document.getElementById("me");
+        var svye = document.getElementById("svy");
+        var gce = document.getElementById("gc");
+        var el = document.getElementById("el");
+        var p = 200;
+        var m = 0;
+        var svy = 0;
+        var gc = 0;
+        var sap = 3;
+        var sagc = 1;
+        var sam = 0;
+        var iyot = 1;
+        var demir = 1;
+        var cıva = 0;
+        var fosfor = 0;
+        var uranyum = 0;
+        var kadulyum = 0;
+        var sezyum = 0;
+        var hidrojen = 0;
+        var oksijen = 0;
+        var helyum = 0;
+        var sülfür = 0;
+        var potasyum = 0;
+        var sodyum = 0;
+        var klor = 0;
+        var radyum = 0;
+        var rubidyum = 0;
+        var altın = 0;
+        var amonyak = 0;
+        var neon = 0;
+        var kurşun = 0;
+        var ebv = "yk";
+        function PKT(){
+            if(document.getElementById("pkt").value == "snfbskn2026"){
+                alert("Ooo Sınıf Başkanı Olma Similatörden Gelmişsin.Bu Stra oyunu değil ha tam similatör tarzı pet similatör gibi.Hoşgeldin baya yardım etmek gerekir sanada.");
+                p = 35000;
+                m = 5;
+                svy = 1500;
+                gc = 2000;
+                sagc = 753;
+                sap = 1526;
+            }
+            else if(document.getElementById("pkt").value == "hizlimuc2"){
+                p = 30000;
+                m = 12;
+                svy = 2500;
+                gc = 3000;
+                sagc = 750;
+                sap = 1530;
+            }
+        }
+        function AS(){
+            if(p >= 200){
+                p -= 200;
+                svy += 2;
+                pe.textContent = "Puan: " + p;
+                svye.textContent = "Seviye: " + svy;
+                var random = Math.random();
+                if(random < 0.1){
+altın += 1;
+sap += 10;
+sagc += 2;
+el.textContent += "\n Altın";
+                }
+                else if(random < 0.2){
+oksijen += 1;
+el.textContent += "\n Oksijen";
+                }
+                else if(random < 0.4){
+demir += 1;
+sagc += 1;
+el.textContent += "\n Demir";
+                }
+                else if(random < 0.7){
+fosfor += 1;
+el.textContent += "\n Fosfor";
+                }
+                else if(random < 1){
+iyot += 1;
+sap += 3;
+el.textContent += "\n İyot";
+                }
+            }
+        }
+        function BS(){
+            if(p >= 1500){
+                p -= 1500;
+                svy += 5;
+                pe.textContent = "Puan: " + p;
+                svye.textContent = "Seviye: " + svy;
+                var random = Math.random();
+                if(random < 0.1){
+potasyum += 1;
+sap += 26;
+sagc += 10;
+el.textContent += "\n Potasyum";
+                }
+                else if(random < 0.2){
+sülfür += 1;
+el.textContent += "\n Sülfür";
+                }
+                else if(random < 0.4){
+altın += 1;
+sap += 10;
+sagc += 2;
+el.textContent += "\n Altın";
+                }
+                else if(random < 0.6){
+klor += 1;
+sap += 8;
+sagc += 1;
+el.textContent += "\n Klor";
+                }
+                else if(random < 0.8){
+helyum += 1;
+el.textContent += "\n Helyum";
+                }
+                else if(random < 1){
+AS()
+                }
+            }
+        }
+        function CS(){
+            if(p >= 10000){
+                p -= 10000;
+                svy += 15;
+                pe.textContent = "Puan: " + p;
+                svye.textContent = "Seviye: " + svy;
+                var random = Math.random();
+                if(random < 0.05){
+uranyum += 1;
+sap += 100;
+sagc += 30;
+el.textContent += "\n Uranyum";
+                }
+                else if(random < 0.3){
+sezyum += 1;
+sap += 75;
+sagc += 25;
+el.textContent += "\n Sezyum";
+                }
+                else if(random < 0.5){
+rubidyum += 1;
+sap += 30;
+sagc += 20;
+el.textContent += "\n Rubidyum";
+                }
+                else if(random < 0.6){
+potasyum += 1;
+sap += 26;
+sagc += 10;
+el.textContent += "\n Potasyum";
+                }
+                else if(random < 0.8){
+neon += 1;
+sap += 30;
+sagc += 1;
+el.textContent += "\n Neon";
+                }
+                else if(random < 1){
+BS()
+                }
+            }
+        }
+        function DS(){
+            if(m >= 3){
+                m -= 3;
+                svy += 50;
+                me.textContent = "Mücevher: " + m;
+                svye.textContent = "Seviye: " + svy;
+                var random = Math.random();
+                if(random < 0.05){
+uranyum += 1;
+sap += 100;
+sagc += 30;
+el.textContent += "\n Uranyum";
+                }
+                else if(random < 0.2){
+sezyum += 1;
+sap += 75;
+sagc += 25;
+el.textContent += "\n Sezyum";
+                }
+                else if(random < 0.3){
+cıva += 1;
+sap += 50;
+sagc += 20;
+el.textContent += "\n Cıva";
+                }
+                else if(random < 0.5){
+amonyak += 1;
+sap += 30;
+sagc += 25;
+el.textContent += "\n Amonyak";
+                }
+                else if(random < 0.6){
+potasyum += 1;
+sap += 26;
+sagc += 10;
+el.textContent += "\n Potasyum";
+                }
+                else if(random < 1){
+CS()
+                }
+            }
+        }
+        function ES(){
+            if(m >= 10){
+                m -= 10;
+                svy += 250;
+                me.textContent = "Mücevher: " + m;
+                svye.textContent = "Seviye: " + svy;
+                var random = Math.random();
+                if(random < 0.05){
+kadulyum += 1;
+sap += 1000;
+sagc += 750;
+el.textContent += "\n Kadulyum";
+                }
+                else if(random < 0.2){
+radyum += 1;
+sap += 175;
+sagc += 250;
+el.textContent += "\n Radyum";
+                }
+                else if(random < 0.3){
+ebv = "evt";
+el.textContent += "\n Element Birleştirici";
+                }
+                else if(random < 0.5){
+uranyum += 1;
+sap += 100;
+sagc += 30;
+el.textContent += "\n Uranyum";
+                }
+                else if(random < 0.6){
+kurşun += 1;
+sap += 70;
+sagc += 20;
+el.textContent += "\n Kurşun";
+                }
+                else if(random < 1){
+DS()
+                }
+            }
+        }
+        setInterval(function(){
+p += sap;
+gc += sagc;
+m += sam;
+pe.textContent = "Puan: " + p;
+gce.textContent = "Güç: " + gc;
+me.textContent = "Mücevher: " + m;
+        }, 1000);
+        function S(){
+            if(svy > 100000){
+                var random = Math.random();
+                if((random * (svy * 100)) < gc){
+                    m += 3;
+                    svy += 500;
+                    me.textContent = "Mücevher: " + m;
+                    svye.textContent = "Seviye: " + svy;
+                }
+                else{
+                    gc -= 5000;
+                    gce.textContent = "Güç: " + gc;
+                }
+            }
+            else if(svy > 10000){
+                var random = Math.random();
+                if((random * (svy * 5)) < gc){
+                    m += 2;
+                    svy += 250;
+                    me.textContent = "Mücevher: " + m;
+                    svye.textContent = "Seviye: " + svy;
+                }
+                else{
+                    gc -= 2500;
+                    gce.textContent = "Güç: " + gc;
+                }
+            }
+            else if(svy > 2000){
+                var random = Math.random();
+                if((random * svy / 4) < gc){
+                    m += 1;
+                    svy += 100;
+                    me.textContent = "Mücevher: " + m;
+                    svye.textContent = "Seviye: " + svy;
+                }
+                else{
+                    gc -= 1250;
+                    gce.textContent = "Güç: " + gc;
+                }
+            }
+        }
+        function EB(){
+            if(ebv == "evt"){
+                if(document.getElementById("be").value == "poh" && fosfor >= 1 && oksijen >= 1 && hidrojen >= 1){
+                    sap += 40;
+                    sagc += 20;
+                    el.textContent += "\n Fosforoksit Hidrojen";
+                }
+                else if(document.getElementById("be").value == "cskad" && kadulyum >= 1 && cıva >= 1 && sezyum >= 1){
+                    alert("Başarım:Artık beklemekte işe yarar.Paket kodu: hizlimuc2 ve sınıf başkanı olma similatördede çalışır");
+                sam += 1;
+                }
+                else if(document.getElementById("be").value == "soph" && sülfür >= 1 && oksijen >= 1 && fosfor >= 1 && hidrojen >= 1){
+                sap += 250;
+                }
+                else if(document.getElementById("be").value == "hs" && helyum >= 1 && sezyum >= 1 && oksijen >= 1){
+                sap += 100;
+                sagc += 75;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
